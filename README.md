@@ -8,7 +8,7 @@
   />
 </p>
 
-```this section is reserved for adding skills in future..........```
+<!--this section is reserved for adding skills in future..........-->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;MERN+Stack+Enthusiast;DSA+in+C%2B%2B;CS+Student+%40+KITCOEK" alt="Typing SVG" />
 <!--This is reserved```-->
 </div>
